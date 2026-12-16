@@ -1003,6 +1003,8 @@ button.dd-item {
 .row-main:lang(zh), .lead:lang(zh), .footer-desc:lang(zh), .birthday-note:lang(zh) {
   word-spacing: -.3em;
 }
+/* Keep the full English tagline on one line at the panel's maximum width. */
+[data-i18n="project-sniplite-desc"]:lang(en) { word-spacing: -.25em; }
 
 /* Phones show the name alone in every row: the second part (description,
    handle, address, licence) is left out, so each row is one short line. */
